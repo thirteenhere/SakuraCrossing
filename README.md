@@ -1,9 +1,17 @@
-# Sakura Crossing 🌸
+# Sakura Crossing
+
+▶ **Live:** https://thirteenhere.github.io/SakuraCrossing/
+
+Pixel-art sakura railroad crossing by the ocean.
+
+Made with ❤️ by Thirtéèn
+
+---
 
 A pixel-art sakura railroad crossing by the ocean, drawn dot-by-dot in one
 standalone HTML file — no libraries, no build step, works offline.
 
-**Live page:** https://paruiparuigautam77.github.io/SakuraCrossing/
+**Live page:** https://thirteenhere.github.io/SakuraCrossing/
 
 ## What's in the scene
 
